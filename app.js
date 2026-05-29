@@ -46,5 +46,15 @@ app.use((err, req, res, next) => {
   res.status(500).json({ error: 'Server error!' });
 });
 
+app.get('\todos\:id',(req,res)=>{
+       
+  const id = parseInt(req.params.id);
+
+  const todo = todos.find
+})
+
+
+
+
 const PORT = 3002;
 app.listen(PORT, () => console.log(`Server on port ${PORT}`));
